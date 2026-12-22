@@ -50,5 +50,9 @@
     "babel-plugin-styled-components": "^2.1.4",
     "sass": "^1.64.1",
     "webpack": "^5.88.2"
+  },
+  "overrides": {
+    "cross-spawn": "^7.1.2",
+    "tar": "^8.1.12"
   }
 }
